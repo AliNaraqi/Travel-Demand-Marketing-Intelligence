@@ -18,22 +18,7 @@ The planning document is `Travel-Demand-Marketing-Intelligence.md`. The runnable
 
 Figures from this project describe two hotels with scheduled arrivals from July 2015 through August 2017. Estimated booking value is recorded ADR times reserved nights. It is not revenue. The data has no ad spend, impressions, or campaign assignment, so CTR, CPC, CPA, and ROAS are refused.
 
-## Run it
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-cp .env.example .env
-python -m src.data.ingest
-python -m src.models.forecasting
-python -m src.models.segmentation
-python -m src.models.cancellation
-python -m src.marketing.recommendations
-streamlit run app/Home.py
-python -m pytest -q
-python -m evaluation.evaluate_agent
-```
 
 `python -m src.data.ingest` downloads the TidyTuesday release of the Antonio, de Almeida, and Nunes (2019) hotel booking demand dataset into `data/raw/` when that folder is empty. The paper is CC BY 4.0. Source files and the DuckDB database stay local and are gitignored.
 
