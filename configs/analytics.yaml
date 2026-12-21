@@ -1,0 +1,19 @@
+lead_time_buckets:
+  - {name: "0-7", min: 0, max: 7}
+  - {name: "8-30", min: 8, max: 30}
+  - {name: "31-60", min: 31, max: 60}
+  - {name: "61-90", min: 61, max: 90}
+  - {name: "91+", min: 91, max: null}
+adr:
+  negative_below: 0
+  extreme_above: 1000
+country_min_bookings: 50
+booking_creation_truncation_days: 91
+high_cancellation_lift: 0.05
+high_cancellation_min_bookings: 200
+short_window_share: 0.25
+value_segment_min_bookings: 200
+dataset:
+  combined_filename: hotels.csv
+  download_url: https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-02-11/hotels.csv
+  citation: "Antonio, N., de Almeida, A., and Nunes, L. (2019). Hotel booking demand datasets. Data in Brief. CC BY 4.0. Combined file via TidyTuesday 2020-02-11."

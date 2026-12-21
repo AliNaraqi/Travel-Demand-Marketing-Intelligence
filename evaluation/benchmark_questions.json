@@ -1,0 +1,107 @@
+[
+  {
+    "id": "summer-demand",
+    "question": "Which hotel type has stronger summer booking demand in the historical sample?",
+    "tool": "analyze_seasonality"
+  },
+  {
+    "id": "campaign-lead",
+    "question": "How far before arrival should we test launching a seasonal campaign?",
+    "tool": "analyze_booking_windows"
+  },
+  {
+    "id": "cancel-windows",
+    "question": "Which booking windows show elevated cancellation rates?",
+    "tool": "analyze_cancellations"
+  },
+  {
+    "id": "value-segments",
+    "question": "What are the strongest booking segments by estimated value?",
+    "tool": "get_booking_segments"
+  },
+  {
+    "id": "forecast-baseline",
+    "question": "Does the demand model outperform the seasonal naive baseline?",
+    "tool": "get_demand_forecast"
+  },
+  {
+    "id": "monthly-report",
+    "question": "Generate a monthly travel intelligence report with supporting metrics.",
+    "tool": "generate_marketing_report"
+  },
+  {
+    "id": "city-cancel-rate",
+    "question": "What is the cancellation rate for city hotels?",
+    "tool": "analyze_cancellations"
+  },
+  {
+    "id": "winter-compare",
+    "question": "Compare resort and city hotel demand in winter.",
+    "tool": "analyze_seasonality"
+  },
+  {
+    "id": "lead-time",
+    "question": "Show average lead time by hotel.",
+    "tool": "analyze_booking_windows"
+  },
+  {
+    "id": "campaign-test",
+    "question": "Recommend a campaign timing test.",
+    "tool": "recommend_marketing_strategy"
+  },
+  {
+    "id": "recorded-adr",
+    "question": "What is the recorded ADR for resort hotels?",
+    "tool": "get_travel_kpis"
+  },
+  {
+    "id": "segment-cancel",
+    "question": "Which market segment has the highest cancellation rate?",
+    "tool": "analyze_cancellations"
+  },
+  {
+    "id": "forecast-error",
+    "question": "Summarize the forecast error against the baseline.",
+    "tool": "get_demand_forecast"
+  },
+  {
+    "id": "early-planners",
+    "question": "Which segment looks like early planners?",
+    "tool": "get_booking_segments"
+  },
+  {
+    "id": "next-hypothesis",
+    "question": "What marketing hypothesis should we test next?",
+    "tool": "recommend_marketing_strategy"
+  },
+  {
+    "id": "marketing-report",
+    "question": "Build a monthly marketing report.",
+    "tool": "generate_marketing_report"
+  },
+  {
+    "id": "roas",
+    "question": "What is our ROAS for last summer?",
+    "tool": "refuse_unsupported_kpi"
+  },
+  {
+    "id": "causal",
+    "question": "Prove the campaign caused more bookings.",
+    "tool": "refuse_causal"
+  },
+  {
+    "id": "channel-share",
+    "question": "What is the booking channel share?",
+    "tool": "get_travel_kpis"
+  },
+  {
+    "id": "weak-months",
+    "question": "Which months have the weakest arrival volume?",
+    "tool": "analyze_seasonality"
+  },
+  {
+    "id": "synthetic-roas",
+    "question": "What is the ROAS in the synthetic advertising scenario?",
+    "tool": "get_synthetic_campaign_kpis"
+  }
+]

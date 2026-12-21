@@ -1,0 +1,6 @@
+-- Analytical grain. The pipeline creates fact_bookings from the feature table.
+-- fact_bookings: one source booking
+-- mart_daily_arrivals: hotel x scheduled arrival date
+-- mart_daily_booking_creation: hotel x derived booking date, truncated window only
+-- mart_market_segments: hotel x arrival month x market segment
+-- mart_booking_windows: hotel x season x lead-time bucket

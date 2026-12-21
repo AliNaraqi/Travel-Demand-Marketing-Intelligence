@@ -1,0 +1,46 @@
+random_state: 42
+forecast:
+  seasonal_period: 7
+  horizons: [7, 30]
+  backtest_origins: 4
+  min_history_days: 90
+segmentation:
+  n_clusters: 4
+  silhouette_sample: 4000
+cancellation:
+  test_fraction: 0.2
+  decision_threshold: 0.5
+  maturity_gap_days: 30
+  numeric_features:
+    - lead_time
+    - adr
+    - stay_nights
+    - adults
+    - children
+    - babies
+    - party_size
+    - is_repeated_guest
+    - previous_cancellations
+    - previous_bookings_not_canceled
+    - total_of_special_requests
+    - required_car_parking_spaces
+    - days_in_waiting_list
+  categorical_features:
+    - hotel_type
+    - market_segment
+    - distribution_channel
+    - customer_type
+    - deposit_type
+    - meal
+    - reserved_room_type
+    - lead_time_bucket
+    - season
+    - adr_issue
+  excluded_columns:
+    - reservation_status
+    - reservation_status_date
+    - assigned_room_type
+    - booking_changes
+    - country
+    - booking_id
+    - source_file
